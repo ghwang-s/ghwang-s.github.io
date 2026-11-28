@@ -37,14 +37,14 @@ interests:
 education:
   - degree: M.S. in Computer Science and Technology
     institution: School of Computer Science and Technology, University of Chinese Academy of Sciences (UCAS)
-    start: 2025-09-01
-    end: 2028-06-30
+    start: "2025"
+    end: "2028"
     summary: |
       Focusing on Large Language Model post-training, knowledge distillation, and reinforcement learning.
   - degree: B.S. in Computer Science and Technology
     institution: Jiangxi University of Finance and Economics
-    start: 2021-09-01
-    end: 2025-07-01
+    start: "2021"
+    end: "2025"
     summary: |
       GPA: 89.05/100. Outstanding Graduation Thesis Award, Academic Star of JUFE, Merit Student.
 
