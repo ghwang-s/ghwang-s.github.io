@@ -1,4 +1,4 @@
 ---
 title: Notes
-view: compact
+view: date-title-summary
 ---
