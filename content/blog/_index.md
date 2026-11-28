@@ -1,4 +1,4 @@
 ---
-title: Technical Blog
-view: card
+title: Notes
+view: compact
 ---

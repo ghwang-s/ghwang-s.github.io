@@ -58,18 +58,4 @@ sections:
         exclude_featured: false
     design:
       view: citation
-
-  - block: collection
-    id: blog
-    content:
-      title: Latest Technical Blog
-      subtitle: 'Notes on LLM Post-Training, OPD/MOPD, RL, and Research Papers'
-      text: ''
-      page_type: blog
-      count: 6
-      order: desc
-    design:
-      view: card
-      spacing:
-        padding: [0, 0, 0, 0]
 ---
