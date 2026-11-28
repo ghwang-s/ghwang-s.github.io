@@ -1,0 +1,119 @@
+hugoblox:
+  schema: "2.0"
+
+  identity:
+    name: "Guanghui Wang"
+    organization: "School of Computer Science and Technology, UCAS"
+    type: person
+    tagline: "LLM Post-Training, Knowledge Distillation & RL"
+    description: "Academic homepage and technical blog of Guanghui Wang, M.S. student at the School of Computer Science and Technology, University of Chinese Academy of Sciences (UCAS)."
+    social:
+      twitter: ""
+
+  theme:
+    mode: system
+    pack: "default"
+    colors:
+      primary: ""
+      secondary: ""
+      neutral: ""
+    colors_light: {}
+    colors_dark: {}
+    surfaces:
+      background: ""
+      foreground: ""
+      header:
+        background: ""
+        foreground: ""
+      footer:
+        background: ""
+        foreground: ""
+
+  typography:
+    pack: "academic"
+
+  layout:
+    radius: "md"
+    spacing: "spacious"
+    avatar_shape: circle
+
+  header:
+    enable: true
+    style: navbar
+    sticky: true
+    align: center
+    search: true
+    theme_toggle: true
+    theme_picker: false
+    language_switcher: false
+    cta:
+      enable: false
+      text: ""
+      url: ""
+
+  footer:
+    style: minimal
+    language_switcher: false
+    text: ""
+
+  copyright:
+    notice: "© {year} {name}."
+    license:
+      type: custom
+
+  seo:
+    title: "Guanghui Wang | Academic Homepage"
+    ai:
+      allow:
+        - /
+      disallow: []
+      note: "Academic homepage and research blog of Guanghui Wang."
+      contact: "guanghui6691@gmail.com"
+
+  content:
+    math:
+      enable: true
+    toc:
+      enable: true
+    reading_time:
+      enable: true
+    citations:
+      style: apa
+
+  search:
+    enable: true
+    suggestions:
+      - "ABKD"
+      - "Bridge-Garden"
+      - "OPD"
+      - "MOPD"
+    quick_actions: []
+
+  comments:
+    enable: false
+    provider: ""
+
+  repository:
+    enable: false
+    url: "https://github.com/ghwang-s/ghwang-s.github.io"
+    branch: main
+    content_dir: content
+
+  locale:
+    date_format: "Jan 2, 2006"
+    time_format: "3:04 PM"
+    address_format: en-us
+
+  security:
+    frame_options: allow
+
+  privacy:
+    enable: false
+    anonymize_analytics: true
+
+  debug:
+    enable: false
+
+  pro:
+    hide_attribution: false
+    affiliate_code: ""

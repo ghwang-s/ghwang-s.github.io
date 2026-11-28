@@ -1,0 +1,94 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Guanghui Wang
+  given: Guanghui
+  family: Wang
+  alternate: '王广辉'
+  pronunciation: ''
+  pronouns: he/him
+status:
+  icon: "✨"
+role: M.S. Student in Computer Science
+bio: |
+  I am an M.S. student at the School of Computer Science and Technology, University of Chinese Academy of Sciences (UCAS). My research focuses on Large Language Models, Knowledge & On-Policy Distillation, and Reinforcement Learning.
+
+affiliations:
+  - name: School of Computer Science and Technology, UCAS
+    url: https://scst.ucas.ac.cn/
+
+links:
+  - icon: at-symbol
+    url: mailto:guanghui6691@gmail.com
+    label: E-mail Me
+  - icon: brands/github
+    url: https://github.com/ghwang-s
+    label: GitHub
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=nX6SvJ0AAAAJ
+    label: Google Scholar
+
+interests:
+  - Large Language Models
+  - Knowledge & On-Policy Distillation (OPD / MOPD)
+  - Reinforcement Learning
+
+education:
+  - degree: M.S. in Computer Science and Technology
+    institution: School of Computer Science and Technology, University of Chinese Academy of Sciences (UCAS)
+    start: 2025-09-01
+    end: 2028-06-30
+    summary: |
+      Focusing on Large Language Model post-training, knowledge distillation, and reinforcement learning.
+  - degree: B.S. in Computer Science and Technology
+    institution: Jiangxi University of Finance and Economics
+    start: 2021-09-01
+    end: 2025-07-01
+    summary: |
+      GPA: 89.05/100. Outstanding Graduation Thesis Award, Academic Star of JUFE, Merit Student.
+
+experience: []
+
+skills:
+  - name: Research & Frameworks
+    items:
+      - label: PyTorch & DeepSpeed
+        level: 5
+      - label: vLLM & VERL
+        level: 5
+      - label: LLM Distillation & RL
+        level: 5
+  - name: Programming
+    items:
+      - label: Python
+        level: 5
+      - label: C / C++
+        level: 4
+      - label: Linux & Distributed Training
+        level: 4
+
+languages:
+  - name: Chinese
+    level: 5
+    label: Native
+  - name: English
+    level: 4
+    label: Professional Working Proficiency
+
+awards:
+  - title: ICML 2025 Oral Presentation (Top 1.0%)
+    awarder: International Conference on Machine Learning (ICML)
+    date: "2025-05-01"
+    summary: Selected for Oral Presentation (Top 1.0% of submissions) for ABKD.
+    icon: hero/trophy
+  - title: Outstanding Graduation Thesis Award
+    awarder: Jiangxi University of Finance and Economics
+    date: "2025-06-01"
+    summary: Awarded for outstanding undergraduate thesis in Computer Science.
+    icon: hero/academic-cap
+  - title: First Prize, China National College Student Mathematics Competition (Jiangxi)
+    awarder: Chinese Mathematical Society
+    date: "2023-12-01"
+    summary: First Prize in the Jiangxi provincial division.
+    icon: hero/sparkles
