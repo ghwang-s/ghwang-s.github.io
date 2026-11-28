@@ -28,6 +28,9 @@ links:
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=nX6SvJ0AAAAJ
     label: Google Scholar
+  - icon: hero/book-open
+    url: /notes/
+    label: Notes
 
 interests:
   - Large Language Models
