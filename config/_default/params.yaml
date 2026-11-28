@@ -54,7 +54,7 @@ hugoblox:
   footer:
     style: minimal
     language_switcher: false
-    text: ""
+    text: '<a href="/notes/" style="opacity:0.65">Notes</a>'
 
   copyright:
     notice: "© {year} {name}."

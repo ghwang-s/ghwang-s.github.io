@@ -112,4 +112,4 @@ $$\nabla_\theta F(\theta) = \underbrace{\mathbb{E}_{y \sim \pi_\theta} \left[ \f
 1. 对于单采样词策略梯度形式（GRPO、PPO、Sampled-Token OPD），单条序列除以 $1/L_i$ 会破坏 Softmax 零和对称性并诱发长度膨胀，单域训练应优先采用 `token-mean` 或固定常数分母（`Dr. GRPO`）。
 2. Full-Vocab / Top-$k$ 半梯度 KL 对 $1/L_i$ 免疫方向反转，但在大规模长上下文场景下传输全词表或 Top-$k$ logits 的通信与显存开销较高，工业级系统（如 [Kimi K3](https://arxiv.org/abs/2607.24653)）仍广泛采用 1-标量 Sampled-Token OPD。
 
-当进一步过渡到多师合版（MOPD）场景、同时面对跨领域百倍长度差与 1-标量 Sampled-Token 形式时，全局 `token-mean` 会引发跨领域梯度失衡（参见 [MOPD 梯度竞争分析](/blog/mopd-gradient-competition/)）。
+当进一步过渡到多师合版（MOPD）场景、同时面对跨领域百倍长度差与 1-标量 Sampled-Token 形式时，全局 `token-mean` 会引发跨领域梯度失衡（参见 [MOPD 梯度竞争分析](/notes/mopd-gradient-competition/)）。

@@ -13,7 +13,7 @@ math: true
 toc: true
 ---
 
-在单域 GRPO 与 1-标量 Sampled-Token OPD 中，全局 `token-mean` 可避免单条序列拉长 $L_i$ 稀释负惩罚的长度偏置（参见 [长度偏置分析](/blog/opd-grpo-length-bias/)）。
+在单域 GRPO 与 1-标量 Sampled-Token OPD 中，全局 `token-mean` 可避免单条序列拉长 $L_i$ 稀释负惩罚的长度偏置（参见 [长度偏置分析](/notes/opd-grpo-length-bias/)）。
 
 但在**多师在策略蒸馏（Multi-Teacher On-Policy Distillation, MOPD）**中——例如同时将数学推理、代码、Agent 与指令遵循（IF）多个专家蒸馏到同一学生底座——全局 `token-mean` 会引入显著的**跨领域梯度竞争（Gradient Competition）**。本文从三个正交维度拆解 MOPD 中的标量失衡，梳理 [Open-MOPD](https://arxiv.org/abs/2608.19098)、[DN-MOPD](https://arxiv.org/abs/2609.35347) 与 [D³-MOPD](https://arxiv.org/abs/2608.24987) 的机制与局限，并给出一个零额外教师前向开销的统一目标。
 

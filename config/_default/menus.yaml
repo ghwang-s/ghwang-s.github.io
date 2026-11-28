@@ -8,6 +8,3 @@ main:
   - name: Education
     url: experience/
     weight: 20
-  - name: Notes
-    url: blog/
-    weight: 30
