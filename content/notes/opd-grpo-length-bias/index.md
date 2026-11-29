@@ -1,7 +1,7 @@
 ---
 title: '长度偏置分析：1/L 归一化在 GRPO、Sampled-Token OPD 与 Full-Vocab KL 中的差异'
 summary: '从 Softmax 求导与全梯度/半梯度分解出发，通过 3 词算例阐明单条序列 1/L 归一化在策略梯度与全词表逐 token KL 中的本质差异，并对比四种常见 Loss 聚合方式的适用边界。'
-date: 2026-11-27
+date: 2026-08-26
 authors:
   - me
 tags:
